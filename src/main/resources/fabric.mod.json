@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "nirvanadealerexpansion",
+	"version": "${version}",
+	"name": "Nirvana Dealer Expansion",
+	"description": "Adds rotating profession-aware Nirvana villager trades, finite daily stock, level-based trade progression, automatic Customer villagers when workstations are unavailable, and trade-triggered iron golem hostility.",
+	"authors": [
+		"OpenAI"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.nirvanadealer.NirvanaDealerMod"
+		]
+	},
+	"mixins": [
+		"nirvanadealerexpansion.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.14.21",
+		"minecraft": "1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"recommends": {
+		"nirvana": "*"
+	}
+}
